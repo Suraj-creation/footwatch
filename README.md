@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="FootWatch project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Roadside sensor capturing a footpath event as evidence" width="220">
 </p>
 
 <h1 align="center">FootWatch</h1>
